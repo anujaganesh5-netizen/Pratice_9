@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Lover's Day ❤️</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+        color: #4b1c2d;
+        text-align: center;
+        overflow-x: hidden;
+      }
+
+      header {
+        padding: 80px 20px;
+      }
+
+      header h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+      }
+
+      header p {
+        font-size: 1.2rem;
+      }
+
+      section {
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+        margin-bottom: 20px;
+        color: #7a1f3d;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.8);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        margin-bottom: 40px;
+      }
+
+      ul {
+        list-style: none;
+        font-size: 1.1rem;
+      }
+
+      ul li {
+        margin: 10px 0;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+
+      .photo {
+        height: 200px;
+        background: #ffd6e0;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        color: #7a1f3d;
+      }
+
+      button {
+        background: #e63976;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #c9185d;
+      }
+
+      #surprise {
+        display: none;
+        margin-top: 20px;
+        font-size: 1.3rem;
+        color: #5a0f2e;
+      }
+
+      footer {
+        padding: 40px 20px;
+        font-size: 1.1rem;
+      }
+      .card span {
+        color: #c9185d;
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        font-size: medium;
+      }
+      .heart {
+        position: fixed;
+        top: -10px;
+        font-size: 20px;
+        animation: fall 5s linear infinite;
+        color: #e63976;
+      }
+
+      @keyframes fall {
+        to {
+          transform: translateY(110vh);
+          opacity: 0;
+        }
+      }
+      img {
+        object-fit: cover;
+        width: 200px;
+        height: 230px;
+        gap: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Happy Lover’s Day ❤️</h1>
+      <p>To the man who owns my heart forever</p>
+    </header>
+
+    <section>
+      <h2>My Love Letter 💌</h2>
+      <div class="card">
+        <p>
+          Enaku Theriyala nee epadi en life la vantha nu.Na epadi un mela evolo
+          pathiyam anan nu thrla but oru thing
+          <span>You are my everything-Na una epom vittu poga matten </span>.En
+          life la kedacha oru periya
+          <span>gift 🎁 nee tha patu--Thanks for everything</span> you do for
+          me.<span>I am so lucky to got you in my life patuma.</span>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Our Journey 💞</h2>
+      <div class="card">
+        <p>
+          From the moment we met, my life changed beautifully.In jenmathula nee
+          tha en husband na tha un wife💞 patu.<span
+            >I am promise you mama💞</span
+          >Un Happy-Sad-Hard time ellathulayum na un koda tha papa irupan.<span
+            >MY Sandakara-Mylife-Stress booster-Happiness-2nd mother</span
+          >
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why I Love You 💖</h2>
+      <div class="card">
+        <ul>
+          <li>❤️ You <span> support me in everything</span></li>
+          <li>❤️ You make me <span>laugh even on hard days</span></li>
+          <li>❤️ You <span>love me just the way I am</span></li>
+          <li>❤️ You are my <span>best friend</span></li>
+           <li>❤️ You are my <span>second mother</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Our Memories 📸</h2>
+      <div class="gallery">
+        <div class="photo">
+          <img src="./WhatsApp Image 2026-02-03 at 2.36.54 PM.jpeg" />
+        </div>
+        <div class="photo">
+          <img src="./WhatsApp Image 2026-02-03 at 2.36.55 PM.jpeg" alt="" />
+        </div>
+        <div class="photo">
+          <img
+            src="./WhatsApp Image 2026-02-03 at 2.36.57 PM (1).jpeg"
+            alt=""
+          />
+        </div>
+        <div class="photo">
+          <img src="./WhatsApp Image 2026-02-03 at 2.36.57 PM.jpeg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>A Special Surprise 🎁</h2>
+      <button onclick="showSurprise()">Click Me ❤️</button>
+      <div id="surprise">
+        You are my today, my tomorrow, and my forever 💍❤️
+        <span>Love you purusha ❤️..I am always with you papa❤️</span>
+      </div>
+    </section>
+
+    <footer>
+      Forever Yours,<br />
+      ❤️ Your Wife ❤️
+    </footer>
+
+    <script>
+      function showSurprise() {
+        document.getElementById("surprise").style.display = "block";
+      }
+
+      function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = 3 + Math.random() * 3 + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 5000);
+      }
+
+      setInterval(createHeart, 300);
+    </script>
+  </body>
+</html>
